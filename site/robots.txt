@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://dscarimbos.github.io/site/sitemap.xml
